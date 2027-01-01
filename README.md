@@ -16,7 +16,7 @@ Ou baixe os arquivos soltos da última versão em **[Releases](https://github.co
 
 ## Premium
 
-Controle fora de casa pela internet (cifrado de ponta a ponta), ligar o PC pelo celular (Wake‑on‑LAN), responder pedidos de administrador pelo celular (permitido uma vez no PC), vários PCs no mesmo celular, mais de 6 apps e troca de arquivos sem limite (no grátis: 3 GB a cada 6 horas). O Premium é do PC: todos os celulares pareados com ele usam.
+Controle fora de casa pela internet (cifrado de ponta a ponta), ligar o PC pelo celular (Wake‑on‑LAN), responder pedidos de administrador pelo celular (permitido uma vez no PC), vários PCs no mesmo celular, mais de 6 apps e troca de arquivos sem limite (no grátis: 6 GB a cada 6 horas). O Premium é do PC: todos os celulares pareados com ele usam.
 
 - **US$ 3,49/mês, direto no PC com cartão (Stripe):** ícone do BridgePad perto do relógio → **⭐ Ativar Premium** → **Sim**. O Premium ativa sozinho depois do pagamento, sem chave.
 - **US$ 4,99/mês pelo Gumroad:** 👉 [charlesfelix.gumroad.com/l/bridgepad-premium](https://charlesfelix.gumroad.com/l/bridgepad-premium) — depois, no PC: **⭐ Ativar Premium** → **Não** → cole a chave de licença.
