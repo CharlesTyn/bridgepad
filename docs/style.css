@@ -58,3 +58,4 @@ body:not(.pt) [lang="pt"], body.pt [lang="en"] { display:none !important; }
   .shots { grid-template-columns:repeat(3,1fr); }
   nav a.opt { display:none; }
 }
+.btn.play { border-color:#01875f; color:#34d399; }
