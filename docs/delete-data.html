@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your data — BridgePad</title>
+<meta name="description" content="How to delete the data BridgePad keeps.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="brand"><img src="img/icon.png" alt="">BridgePad</span>
+  <nav>
+    <span class="langs"><button data-l="en" onclick="setLang('en')">EN</button> <button data-l="pt" onclick="setLang('pt')">PT</button></span>
+  </nav>
+</div></header>
+<main class="doc">
+<div lang="en">
+<h1>Delete your BridgePad data</h1>
+<p>BridgePad (app and Windows program, developer: Tyn) has no user accounts. Almost everything stays on your own phone and PC. The only data kept on our server (the "bridge", hosted by Cloudflare) exists when you turn on the optional internet features (control from outside home, Alexa, turning on the PC remotely): a random PC identifier, hashes of access tokens, the phone's notification token (Firebase Cloud Messaging), the PC name and the names in your "Open app" list (Alexa only).</p>
+<h2>How to delete it</h2>
+<ol>
+  <li><b>On the phone:</b> in the app open ⭐ Premium → "Turn off for this phone" (control from outside home). Uninstalling the app deletes everything stored on the phone.</li>
+  <li><b>On the PC:</b> BridgePad icon next to the clock → remove the phone under "Connected devices" and turn off Alexa. Uninstalling the program deletes its data on the PC (<code>C:\ProgramData\BridgePad</code>).</li>
+  <li><b>Or by email:</b> write to <a href="mailto:tynnfg15@gmail.com">tynnfg15@gmail.com</a> with the subject "Delete my BridgePad data" and the name of your PC. We delete the bridge data within 30 days.</li>
+</ol>
+<h2>What is deleted and what is kept</h2>
+<p>When a feature is turned off or a phone is removed, its data on the bridge is deleted. After an email request we delete all bridge data of your PC. Nothing is kept afterwards, except payment records that Stripe or Gumroad must keep by law (we do not control those; see their privacy policies).</p>
+<p><a href="privacy.html">Full privacy policy</a></p>
+</div>
+<div lang="pt">
+<h1>Excluir seus dados do BridgePad</h1>
+<p>O BridgePad (app e programa para Windows, desenvolvedor: Tyn) não tem contas de usuário. Quase tudo fica no seu próprio celular e PC. Os únicos dados guardados no nosso servidor (a "ponte", hospedada na Cloudflare) existem quando você liga os recursos opcionais pela internet (controle fora de casa, Alexa, ligar o PC à distância): um identificador aleatório do PC, resumos (hash) dos tokens de acesso, o token de notificação do celular (Firebase Cloud Messaging), o nome do PC e os nomes da sua lista "Abrir app" (só com a Alexa).</p>
+<h2>Como excluir</h2>
+<ol>
+  <li><b>No celular:</b> no app, abra ⭐ Premium → "Desativar neste celular" (controle fora de casa). Desinstalar o app apaga tudo o que fica no celular.</li>
+  <li><b>No PC:</b> ícone do BridgePad perto do relógio → remova o celular em "Aparelhos conectados" e desligue a Alexa. Desinstalar o programa apaga os dados dele no PC (<code>C:\ProgramData\BridgePad</code>).</li>
+  <li><b>Ou por e-mail:</b> escreva para <a href="mailto:tynnfg15@gmail.com">tynnfg15@gmail.com</a> com o assunto "Excluir meus dados do BridgePad" e o nome do seu PC. Apagamos os dados da ponte em até 30 dias.</li>
+</ol>
+<h2>O que é apagado e o que fica</h2>
+<p>Quando um recurso é desligado ou um celular é removido, os dados dele na ponte são apagados. Com um pedido por e-mail, apagamos todos os dados do seu PC na ponte. Nada fica guardado depois, exceto registros de pagamento que o Stripe ou o Gumroad precisam manter por lei (não controlamos esses; veja as políticas de privacidade deles).</p>
+<p><a href="privacy.html">Política de privacidade completa</a></p>
+</div>
+</main>
+</body>
+</html>
