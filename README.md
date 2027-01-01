@@ -16,12 +16,12 @@ Ou baixe os arquivos soltos da última versão em **[Releases](https://github.co
 
 ## Premium
 
-**US$ 2,99/mês:** controle fora de casa pela internet (cifrado de ponta a ponta), ligar o PC pelo celular (Wake‑on‑LAN), responder pedidos de administrador pelo celular (permitido uma vez no PC), vários PCs no mesmo celular, mais de 6 apps e troca de arquivos sem limite (no grátis: 3 GB a cada 6 horas). O Premium é do PC: todos os celulares pareados com ele usam.
-👉 **[charlesfelix.gumroad.com/l/bridgepad-premium](https://charlesfelix.gumroad.com/l/bridgepad-premium)**
+Controle fora de casa pela internet (cifrado de ponta a ponta), ligar o PC pelo celular (Wake‑on‑LAN), responder pedidos de administrador pelo celular (permitido uma vez no PC), vários PCs no mesmo celular, mais de 6 apps e troca de arquivos sem limite (no grátis: 3 GB a cada 6 horas). O Premium é do PC: todos os celulares pareados com ele usam.
 
-Depois de assinar, no PC: ícone do BridgePad perto do relógio → **⭐ Ativar Premium** → cole a chave de licença.
+- **US$ 3,49/mês, direto no PC com cartão (Stripe):** ícone do BridgePad perto do relógio → **⭐ Ativar Premium** → **Sim**. O Premium ativa sozinho depois do pagamento, sem chave.
+- **US$ 4,99/mês pelo Gumroad:** 👉 [charlesfelix.gumroad.com/l/bridgepad-premium](https://charlesfelix.gumroad.com/l/bridgepad-premium) — depois, no PC: **⭐ Ativar Premium** → **Não** → cole a chave de licença.
 
-*Premium (US$ 2.99/month): control from outside home (end‑to‑end encrypted), turn on the PC from your phone, answer administrator requests from the phone (allowed once on the PC), multiple PCs, unlimited apps and file transfers. Premium belongs to the PC: every phone paired with it gets it. After subscribing: BridgePad icon next to the clock → ⭐ Activate Premium → paste your license key.*
+*Premium: control from outside home (end‑to‑end encrypted), turn on the PC from your phone, answer administrator requests from the phone (allowed once on the PC), multiple PCs, unlimited apps and file transfers. Premium belongs to the PC: every phone paired with it gets it. Subscribe right on the PC by card for US$ 3.49/month (BridgePad icon next to the clock → ⭐ Activate Premium → Yes — it turns on by itself), or on Gumroad for US$ 4.99/month (then ⭐ Activate Premium → No → paste your license key).*
 
 ## Como usar
 
