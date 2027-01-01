@@ -25,7 +25,7 @@
 <main class="doc">
 <div lang="en">
 <h1>Privacy policy</h1>
-<p class="upd">Last updated: December 31, 2026</p>
+<p class="upd">Last updated: January 1, 2027</p>
 <!-- BEFORE PUBLISHING: replace Tyn, <a href="mailto:tynnfg15@gmail.com">tynnfg15@gmail.com</a> and the date. -->
 
 <p>BridgePad consists of a phone app and a program for your computer (PC) that talk <b>directly over your home
@@ -34,10 +34,13 @@ Controller: Tyn — contact: <a href="mailto:tynnfg15@gmail.com">tynnfg15@gmail.
 
 <h2>Summary</h2>
 <ul>
-  <li>We <b>do not collect</b>, store on servers, or sell your data.</li>
+  <li>We <b>do not sell</b> your data and collect nothing for ads or analytics. Our server keeps only the minimum needed by the optional internet features below, and only if you turn them on.</li>
   <li>There are no ads, no tracking and no usage analytics.</li>
-  <li>Everything the app shows (PC screen, list of programs and windows) goes from your PC to your phone
+  <li>At home, everything the app shows (PC screen, list of programs and windows) goes from your PC to your phone
       <b>without passing through our servers</b>, over an encrypted connection.</li>
+  <li>Only if you turn on the optional Premium features <b>Control from outside home</b> or <b>Alexa</b> does some
+      data pass through our bridge server — see "Optional internet features" below. Remote control is
+      <b>end-to-end encrypted</b>: the bridge cannot read your screen, files or commands.</li>
 </ul>
 
 <h2>Data kept on your PC</h2>
@@ -62,7 +65,31 @@ and never appears in logs.</p>
 
 <h2>PC screen</h2>
 <p>When you use "Mirror screen", images of your PC screen are sent to your phone while the feature is open.
-They are not recorded and do not pass through our servers.</p>
+They are not recorded. At home they do not pass through our servers; outside home they pass through the bridge
+end-to-end encrypted (unreadable by the bridge).</p>
+
+<h2>Optional internet features (Premium)</h2>
+<p>These are off by default and only work after you turn them on. To make them work, your PC keeps an outgoing
+connection to our bridge server, hosted by <b>Cloudflare</b>.</p>
+<ul>
+  <li><b>Control from outside home:</b> each phone you allow receives, on your home network, its own AES-256 key that
+      only your PC and that phone know. The screen, your commands and the app's requests travel through the bridge
+      <b>encrypted end-to-end</b> with that key, so the bridge (and we) cannot read or change them. The bridge stores
+      only a random PC identifier, a hash of its secret and a hash of each phone's access token. As with any
+      internet service, Cloudflare sees technical data such as IP addresses and the amount of data transferred.
+      File transfer and pairing stay home-only.</li>
+  <li><b>Alexa:</b> when you link the BridgePad skill, Amazon and our bridge handle your voice commands. The bridge
+      stores the PC name and the names of the apps in your "Open app" list (to create the Alexa scenes) and the
+      authorization tokens Amazon needs. Amazon processes voice under its own privacy policy. The skill never unlocks
+      the PC, types, or approves administrator prompts.</li>
+  <li><b>Turning on the PC with Alexa:</b> the bridge sends a short notification through <b>Google Firebase Cloud
+      Messaging</b> to your paired phones (it contains only the PC's network card address, the MAC) so that a phone
+      on your home Wi-Fi sends the wake-up signal.</li>
+  <li><b>Answering administrator requests from the phone:</b> only after someone at the PC allows it in a warning
+      window; the permission is stored on the PC itself, lasts 30 days and can be removed in the BridgePad tray icon.</li>
+</ul>
+<p>To delete this data, turn the feature off (on the PC: BridgePad icon → Alexa / in the app: Premium → Turn off
+outside-home control) or remove the phone in "Connected devices". Data of unused accounts is deleted from the bridge.</p>
 
 <h2>Subscription (Premium)</h2>
 <ul>
@@ -94,7 +121,7 @@ They are not recorded and do not pass through our servers.</p>
 </div>
 <div lang="pt">
 <h1>Política de privacidade</h1>
-<p class="upd">Última atualização: 31 de dezembro de 2026</p>
+<p class="upd">Última atualização: 1º de janeiro de 2027</p>
 <!-- ANTES DE PUBLICAR: troque Tyn, <a href="mailto:tynnfg15@gmail.com">tynnfg15@gmail.com</a> e a data. Publique esta página
      num endereço público (ex.: GitHub Pages, Google Sites ou a página do produto no Gumroad) e use o link na Play. -->
 
@@ -104,10 +131,13 @@ Responsável: Tyn — contato: <a href="mailto:tynnfg15@gmail.com">tynnfg15@gmai
 
 <h2>Resumo</h2>
 <ul>
-  <li>Nós <b>não coletamos</b>, não armazenamos em servidores e não vendemos seus dados.</li>
+  <li>Nós <b>não vendemos</b> seus dados e não coletamos nada para propaganda ou análise. O nosso servidor guarda só o mínimo que os recursos opcionais pela internet (abaixo) precisam, e só se você ligá-los.</li>
   <li>Não há anúncios, rastreamento nem análise de uso.</li>
-  <li>Tudo o que o app mostra (tela do PC, lista de programas e janelas) vai do seu PC para o seu celular
+  <li>Em casa, tudo o que o app mostra (tela do PC, lista de programas e janelas) vai do seu PC para o seu celular
       <b>sem passar por servidores nossos</b>, com conexão criptografada.</li>
+  <li>Só se você ligar os recursos Premium opcionais <b>Controle fora de casa</b> ou <b>Alexa</b> alguns dados
+      passam pela nossa ponte — veja "Recursos opcionais pela internet" abaixo. O controle fora de casa é
+      <b>cifrado de ponta a ponta</b>: a ponte não consegue ver a sua tela, arquivos ou comandos.</li>
 </ul>
 
 <h2>Dados que ficam no seu PC</h2>
@@ -132,7 +162,31 @@ seu PC pela conexão criptografada e é digitada na tela de bloqueio. <b>Ela nã
 
 <h2>Tela do PC</h2>
 <p>Ao usar "Espelhar tela", imagens da tela do seu PC são enviadas ao seu celular enquanto a função estiver aberta.
-Elas não são gravadas e não passam por servidores nossos.</p>
+Elas não são gravadas. Em casa não passam por servidores nossos; fora de casa passam pela ponte cifradas de
+ponta a ponta (a ponte não consegue ver).</p>
+
+<h2>Recursos opcionais pela internet (Premium)</h2>
+<p>Vêm desligados e só funcionam depois que você os liga. Para funcionarem, o seu PC mantém uma conexão de saída
+com a nossa ponte, hospedada na <b>Cloudflare</b>.</p>
+<ul>
+  <li><b>Controle fora de casa:</b> cada celular liberado recebe, na rede de casa, uma chave AES-256 só dele, que
+      apenas o seu PC e esse celular conhecem. A tela, os seus comandos e os pedidos do app passam pela ponte
+      <b>cifrados de ponta a ponta</b> com essa chave — a ponte (e nós) não consegue ler nem alterar. A ponte guarda
+      só um identificador aleatório do PC, o hash do segredo dele e o hash do acesso de cada celular. Como em
+      qualquer serviço de internet, a Cloudflare vê dados técnicos, como endereços IP e a quantidade de dados
+      transferida. Troca de arquivos e pareamento continuam só em casa.</li>
+  <li><b>Alexa:</b> ao ligar a skill BridgePad, a Amazon e a nossa ponte tratam os seus comandos de voz. A ponte
+      guarda o nome do PC e os nomes dos apps da sua lista "Abrir app" (para criar as cenas da Alexa) e as
+      autorizações de que a Amazon precisa. A voz é tratada pela Amazon, conforme a política de privacidade dela.
+      A skill nunca desbloqueia o PC, não digita e não aprova pedidos de administrador.</li>
+  <li><b>Ligar o PC pela Alexa:</b> a ponte manda um aviso curto pelo <b>Google Firebase Cloud Messaging</b> aos
+      seus celulares pareados (contém só o endereço da placa de rede do PC, o MAC), para que um celular no Wi-Fi de
+      casa envie o sinal de ligar.</li>
+  <li><b>Responder pedidos de administrador pelo celular:</b> só depois que alguém no PC permite numa janela de
+      aviso; a permissão fica guardada no próprio PC, vale 30 dias e pode ser retirada no ícone do BridgePad.</li>
+</ul>
+<p>Para apagar esses dados, desligue o recurso (no PC: ícone do BridgePad → Alexa / no app: Premium → Desativar o
+controle fora de casa) ou remova o celular em "Aparelhos conectados". Dados de contas sem uso são apagados da ponte.</p>
 
 <h2>Assinatura (Premium)</h2>
 <ul>
