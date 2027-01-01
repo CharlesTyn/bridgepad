@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the PC program — BridgePad</title>
+<meta name="description" content="Download the free BridgePad program for Windows and connect your phone.">
+<meta property="og:title" content="Get the PC program — BridgePad">
+<meta property="og:image" content="https://charlestyn.github.io/bridgepad/img/og.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+</head>
+<body>
+<!-- Página aberta pelo app (inclusive a versão da Google Play): só o download do programa do PC, sem preços nem compra. -->
+<header><div class="wrap">
+  <span class="brand"><img src="img/icon.png" alt="">BridgePad</span>
+  <nav>
+    <span class="langs"><button data-l="en" onclick="setLang('en')">EN</button> <button data-l="pt" onclick="setLang('pt')">PT</button></span>
+  </nav>
+</div></header>
+<main class="doc">
+  <h1><span lang="en">Get the PC program</span><span lang="pt">Baixe o programa do PC</span></h1>
+  <p><span lang="en">The BridgePad app controls your computer through a small free program that runs on Windows 10 or 11 (64-bit). Open this page <b>on the PC</b> and download it:</span><span lang="pt">O app BridgePad controla o computador por meio de um pequeno programa gratuito para Windows 10 ou 11 (64 bits). Abra esta página <b>no PC</b> e baixe:</span></p>
+  <p><a id="dl" class="btn pri" href="https://github.com/CharlesTyn/bridgepad/releases/latest"><span lang="en">Download for Windows (free)</span><span lang="pt">Baixar para Windows (grátis)</span></a></p>
+  <p class="small" id="ver"></p>
+  <h2><span lang="en">Then</span><span lang="pt">Depois</span></h2>
+  <ol>
+    <li><span lang="en">Run the installer on the PC (Windows may ask for administrator permission).</span><span lang="pt">Rode o instalador no PC (o Windows pode pedir permissão de administrador).</span></li>
+    <li><span lang="en">Keep the phone on the same Wi‑Fi as the PC and open the BridgePad app.</span><span lang="pt">Deixe o celular no mesmo Wi‑Fi do PC e abra o app BridgePad.</span></li>
+    <li><span lang="en">Tap the PC in the list and type the 6-digit code shown on the PC screen.</span><span lang="pt">Toque no PC na lista e digite o código de 6 números que aparece na tela do PC.</span></li>
+  </ol>
+  <p class="small"><a href="privacy.html"><span lang="en">Privacy policy</span><span lang="pt">Política de privacidade</span></a> · <a href="mailto:tynnfg15@gmail.com">tynnfg15@gmail.com</a></p>
+</main>
+<script>
+// Link direto para o instalador da última versão (o nome do arquivo muda a cada versão).
+fetch("https://api.github.com/repos/CharlesTyn/bridgepad/releases/latest").then(function (r) { return r.json(); }).then(function (d) {
+  var a = (d.assets || []).filter(function (x) { return /Instalador.*\.exe$/.test(x.name); })[0];
+  if (!a) return;
+  document.getElementById("dl").href = a.browser_download_url;
+  document.getElementById("ver").textContent = d.tag_name + " · " + (a.size / 1048576).toFixed(0) + " MB";
+}).catch(function () { /* fica o link da página de versões */ });
+</script>
+</body>
+</html>
